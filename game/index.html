@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letterbloom — a word garden</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="ui">
+  <header id="topbar">
+    <div id="brand"><span id="brand-flower">✿</span> Letterbloom</div>
+    <div id="stats">
+      <div class="stat"><span class="stat-label">Petals</span><span id="stat-petals">0</span></div>
+      <div class="stat"><span class="stat-label">Combo</span><span id="stat-combo">×1</span></div>
+      <div class="stat"><span class="stat-label">Garden</span><span id="stat-goal">0/12 ✿</span></div>
+      <div class="stat"><span class="stat-label">Season</span><span id="stat-season">Spring</span></div>
+    </div>
+    <div id="top-buttons">
+      <button id="btn-howto" class="pill">How to play</button>
+      <button id="btn-herbarium" class="pill">Herbarium</button>
+      <button id="btn-sound" class="pill">Sound: on</button>
+    </div>
+  </header>
+  <div id="timer-wrap"><div id="timer-bar"></div></div>
+  <main id="main-row">
+    <aside id="side-panel">
+      <div id="chain-card">
+        <div id="chain-title">Pollination chain</div>
+        <div id="chain-text">Find a word to start the chain.</div>
+      </div>
+      <div id="found-card">
+        <div id="found-title">Words bloomed</div>
+        <div id="found-list"></div>
+      </div>
+      <div id="mode-card">
+        <div id="mode-title">Mode</div>
+        <div id="mode-buttons">
+          <button id="btn-zen" class="mode-btn active">Zen garden</button>
+          <button id="btn-challenge" class="mode-btn">90s challenge</button>
+        </div>
+        <div id="mode-note">Zen: no timer, bloom 12 flowers. Challenge: 90 seconds, beat 120 petals.</div>
+      </div>
+    </aside>
+    <section id="play-area">
+      <div id="ribbon"><span id="ribbon-word">Swipe or type a word…</span><span id="ribbon-points"></span></div>
+      <div id="tray">
+        <div id="grid"></div>
+        <svg id="path-svg"></svg>
+      </div>
+      <div id="controls">
+        <button id="btn-hint" class="ctl">🐝 Bee hint <span id="hint-count">3</span></button>
+        <button id="btn-shuffle" class="ctl">Shuffle <span id="shuffle-count">2</span></button>
+        <button id="btn-clear" class="ctl">Clear</button>
+        <button id="btn-plant" class="ctl primary">Plant word ⏎</button>
+      </div>
+      <div id="toast"></div>
+    </section>
+  </main>
+</div>
+<div id="combo-banner"></div>
+<div id="overlay"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
